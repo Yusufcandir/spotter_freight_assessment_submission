@@ -1,0 +1,11 @@
+@"
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+catboost_info/
+validation_predictions_current_backup.csv
+december_predictions_current_backup.csv
+"@ | Set-Content .gitignore
